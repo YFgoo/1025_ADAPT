@@ -1,0 +1,22 @@
+
+python -u /home/wangyifei/250809/xf_baseline/OFA/NeurIPS2023-One-Fits-All-main/Anomaly_Detection/run.py \
+  --task_name anomaly_detection \
+  --is_training 1 \
+  --root_path /home/wangyifei/250809/xf_baseline/OFA/NeurIPS2023-One-Fits-All-main/converted/mscred_subsets \
+  --model_id OWN \
+  --model GPT4TS \
+  --data OWN \
+  --features M \
+  --seq_len 100 \
+  --pred_len 0 \
+  --gpt_layer 6 \
+  --d_model 768 \
+  --d_ff 8 \
+  --patch_size 1 \
+  --stride 1 \
+  --enc_in 179 \
+  --c_out 179 \
+  --anomaly_ratio 0 \
+  --batch_size 128 \
+  --learning_rate 0.0001 \
+  --train_epochs 10 

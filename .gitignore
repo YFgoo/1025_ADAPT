@@ -1,0 +1,12 @@
+
+# large model files
+*.pth
+*.pt
+*.bin
+checkpoints/
+
+# === large model files ===
+*.pth
+*.pt
+*.bin
+checkpoints/

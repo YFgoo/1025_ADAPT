@@ -1,0 +1,61 @@
+Looking in indexes: https://mirrors.aliyun.com/pypi/simple/
+Requirement already satisfied: torch in /home/wangyifei/.conda/envs/moment_env/lib/python3.11/site-packages (2.0.1)
+Requirement already satisfied: torchvision in /home/wangyifei/.conda/envs/moment_env/lib/python3.11/site-packages (0.23.0)
+Requirement already satisfied: torchaudio in /home/wangyifei/.conda/envs/moment_env/lib/python3.11/site-packages (2.8.0)
+Requirement already satisfied: filelock in /home/wangyifei/.conda/envs/moment_env/lib/python3.11/site-packages (from torch) (3.13.1)
+Requirement already satisfied: typing-extensions in /home/wangyifei/.conda/envs/moment_env/lib/python3.11/site-packages (from torch) (4.12.2)
+Requirement already satisfied: sympy in /home/wangyifei/.conda/envs/moment_env/lib/python3.11/site-packages (from torch) (1.13.3)
+Requirement already satisfied: networkx in /home/wangyifei/.conda/envs/moment_env/lib/python3.11/site-packages (from torch) (3.3)
+Requirement already satisfied: jinja2 in /home/wangyifei/.conda/envs/moment_env/lib/python3.11/site-packages (from torch) (3.1.4)
+Requirement already satisfied: nvidia-cuda-nvrtc-cu11==11.7.99 in /home/wangyifei/.conda/envs/moment_env/lib/python3.11/site-packages (from torch) (11.7.99)
+Requirement already satisfied: nvidia-cuda-runtime-cu11==11.7.99 in /home/wangyifei/.conda/envs/moment_env/lib/python3.11/site-packages (from torch) (11.7.99)
+Requirement already satisfied: nvidia-cuda-cupti-cu11==11.7.101 in /home/wangyifei/.conda/envs/moment_env/lib/python3.11/site-packages (from torch) (11.7.101)
+Requirement already satisfied: nvidia-cudnn-cu11==8.5.0.96 in /home/wangyifei/.conda/envs/moment_env/lib/python3.11/site-packages (from torch) (8.5.0.96)
+Requirement already satisfied: nvidia-cublas-cu11==11.10.3.66 in /home/wangyifei/.conda/envs/moment_env/lib/python3.11/site-packages (from torch) (11.10.3.66)
+Requirement already satisfied: nvidia-cufft-cu11==10.9.0.58 in /home/wangyifei/.conda/envs/moment_env/lib/python3.11/site-packages (from torch) (10.9.0.58)
+Requirement already satisfied: nvidia-curand-cu11==10.2.10.91 in /home/wangyifei/.conda/envs/moment_env/lib/python3.11/site-packages (from torch) (10.2.10.91)
+Requirement already satisfied: nvidia-cusolver-cu11==11.4.0.1 in /home/wangyifei/.conda/envs/moment_env/lib/python3.11/site-packages (from torch) (11.4.0.1)
+Requirement already satisfied: nvidia-cusparse-cu11==11.7.4.91 in /home/wangyifei/.conda/envs/moment_env/lib/python3.11/site-packages (from torch) (11.7.4.91)
+Requirement already satisfied: nvidia-nccl-cu11==2.14.3 in /home/wangyifei/.conda/envs/moment_env/lib/python3.11/site-packages (from torch) (2.14.3)
+Requirement already satisfied: nvidia-nvtx-cu11==11.7.91 in /home/wangyifei/.conda/envs/moment_env/lib/python3.11/site-packages (from torch) (11.7.91)
+Requirement already satisfied: triton==2.0.0 in /home/wangyifei/.conda/envs/moment_env/lib/python3.11/site-packages (from torch) (2.0.0)
+Requirement already satisfied: setuptools in /home/wangyifei/.conda/envs/moment_env/lib/python3.11/site-packages (from nvidia-cublas-cu11==11.10.3.66->torch) (78.1.1)
+Requirement already satisfied: wheel in /home/wangyifei/.conda/envs/moment_env/lib/python3.11/site-packages (from nvidia-cublas-cu11==11.10.3.66->torch) (0.45.1)
+Requirement already satisfied: cmake in /home/wangyifei/.conda/envs/moment_env/lib/python3.11/site-packages (from triton==2.0.0->torch) (4.1.0)
+Requirement already satisfied: lit in /home/wangyifei/.conda/envs/moment_env/lib/python3.11/site-packages (from triton==2.0.0->torch) (18.1.8)
+Requirement already satisfied: numpy in /home/wangyifei/.conda/envs/moment_env/lib/python3.11/site-packages (from torchvision) (2.3.2)
+Collecting torch
+  Downloading https://mirrors.aliyun.com/pypi/packages/5a/63/4fdc45a0304536e75a5e1b1bbfb1b56dd0e2743c48ee83ca729f7ce44162/torch-2.8.0-cp311-cp311-manylinux_2_28_x86_64.whl (888.1 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 888.1/888.1 MB 7.7 MB/s eta 0:00:00
+Requirement already satisfied: pillow!=8.3.*,>=5.3.0 in /home/wangyifei/.conda/envs/moment_env/lib/python3.11/site-packages (from torchvision) (11.0.0)
+Requirement already satisfied: fsspec in /home/wangyifei/.conda/envs/moment_env/lib/python3.11/site-packages (from torch) (2024.6.1)
+Requirement already satisfied: nvidia-cuda-nvrtc-cu12==12.8.93 in /home/wangyifei/.conda/envs/moment_env/lib/python3.11/site-packages (from torch) (12.8.93)
+Requirement already satisfied: nvidia-cuda-runtime-cu12==12.8.90 in /home/wangyifei/.conda/envs/moment_env/lib/python3.11/site-packages (from torch) (12.8.90)
+Requirement already satisfied: nvidia-cuda-cupti-cu12==12.8.90 in /home/wangyifei/.conda/envs/moment_env/lib/python3.11/site-packages (from torch) (12.8.90)
+Requirement already satisfied: nvidia-cudnn-cu12==9.10.2.21 in /home/wangyifei/.conda/envs/moment_env/lib/python3.11/site-packages (from torch) (9.10.2.21)
+Requirement already satisfied: nvidia-cublas-cu12==12.8.4.1 in /home/wangyifei/.conda/envs/moment_env/lib/python3.11/site-packages (from torch) (12.8.4.1)
+Requirement already satisfied: nvidia-cufft-cu12==11.3.3.83 in /home/wangyifei/.conda/envs/moment_env/lib/python3.11/site-packages (from torch) (11.3.3.83)
+Requirement already satisfied: nvidia-curand-cu12==10.3.9.90 in /home/wangyifei/.conda/envs/moment_env/lib/python3.11/site-packages (from torch) (10.3.9.90)
+Requirement already satisfied: nvidia-cusolver-cu12==11.7.3.90 in /home/wangyifei/.conda/envs/moment_env/lib/python3.11/site-packages (from torch) (11.7.3.90)
+Requirement already satisfied: nvidia-cusparse-cu12==12.5.8.93 in /home/wangyifei/.conda/envs/moment_env/lib/python3.11/site-packages (from torch) (12.5.8.93)
+Requirement already satisfied: nvidia-cusparselt-cu12==0.7.1 in /home/wangyifei/.conda/envs/moment_env/lib/python3.11/site-packages (from torch) (0.7.1)
+Requirement already satisfied: nvidia-nccl-cu12==2.27.3 in /home/wangyifei/.conda/envs/moment_env/lib/python3.11/site-packages (from torch) (2.27.3)
+Requirement already satisfied: nvidia-nvtx-cu12==12.8.90 in /home/wangyifei/.conda/envs/moment_env/lib/python3.11/site-packages (from torch) (12.8.90)
+Requirement already satisfied: nvidia-nvjitlink-cu12==12.8.93 in /home/wangyifei/.conda/envs/moment_env/lib/python3.11/site-packages (from torch) (12.8.93)
+Requirement already satisfied: nvidia-cufile-cu12==1.13.1.3 in /home/wangyifei/.conda/envs/moment_env/lib/python3.11/site-packages (from torch) (1.13.1.3)
+Collecting triton==3.4.0 (from torch)
+  Downloading https://mirrors.aliyun.com/pypi/packages/7d/39/43325b3b651d50187e591eefa22e236b2981afcebaefd4f2fc0ea99df191/triton-3.4.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (155.5 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 155.5/155.5 MB 6.4 MB/s eta 0:00:00
+Requirement already satisfied: mpmath<1.4,>=1.1.0 in /home/wangyifei/.conda/envs/moment_env/lib/python3.11/site-packages (from sympy->torch) (1.3.0)
+Requirement already satisfied: MarkupSafe>=2.0 in /home/wangyifei/.conda/envs/moment_env/lib/python3.11/site-packages (from jinja2->torch) (2.1.5)
+Installing collected packages: triton, torch
+  Attempting uninstall: triton
+    Found existing installation: triton 2.0.0
+    Uninstalling triton-2.0.0:
+      Successfully uninstalled triton-2.0.0
+  Attempting uninstall: torch
+    Found existing installation: torch 2.0.1
+    Uninstalling torch-2.0.1:
+      Successfully uninstalled torch-2.0.1
+
+Successfully installed torch-2.8.0 triton-3.4.0

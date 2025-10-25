@@ -1,0 +1,20 @@
+================================================================================
+MOMENT异常检测汇总
+================================================================================
+ subset_id     method  precision  recall     f1    auc
+         0 multiscale     0.8604  0.4882 0.6229 0.9351
+         1 multiscale     0.9271  0.4734 0.6268 0.9385
+         2 multiscale     0.8417  0.5467 0.6628 0.9229
+         3 multiscale     0.8625  0.5301 0.6566 0.9297
+         4 multiscale     0.9042  0.5006 0.6444 0.9423
+         5 multiscale     0.8979  0.5137 0.6535 0.9532
+
+Results saved to /home/wangyifei/weather_baseline2508/moment/moment-main/moment_improved_results/
+
+平均性能:
+PRECISION: 0.8823
+RECALL: 0.5088
+F1: 0.6445
+AUC: 0.9370
+
+最佳F1分数: 0.6628

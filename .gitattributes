@@ -1,0 +1,10 @@
+BASELINE/OFA/** linguist-vendored
+BASELINE/Anomaly-Transformer/** linguist-vendored
+BASELINE/FedFormer_AutoFormer/** linguist-vendored
+**/third_party/** linguist-vendored
+**/vendor/** linguist-vendored
+**/node_modules/** linguist-vendored
+
+**/*.min.js linguist-generated
+**/dist/** linguist-generated
+**/build/** linguist-generated
